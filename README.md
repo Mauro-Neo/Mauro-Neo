@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, eu sou o Mauro Silva
 
-<!--
-**Mauro-Neo/Mauro-Neo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou desenvolvedor front-end sênior e trabalho com React, Angular e TypeScript. Busco vagas de **Front-end Sênior** e **Tech Lead**.
 
-Here are some ideas to get you started:
+Na **Omie**, trabalhei no portal do sacado do ERP, com centenas de milhares de acessos semanais. Participei da reestruturação da arquitetura e da migração para o Vite, conduzi o onboarding de novos devs, fiz code review e distribuí as demandas vindas do suporte.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Antes, atuei no sistema de denúncias da segurança pública de Minas Gerais (Prodemge), com Angular e Java, e em um portal de despesas e reembolsos (Stuo), com React.
+
+Já tive meu próprio negócio, uma luderia com loja e lanchonete. Foi lá que aprendi a pensar em prioridade, prazo e cliente antes de pensar em código.
+
+## Projetos
+
+**[Saldo](https://github.com/Mauro-Neo/Saldos)**: controle financeiro que funciona sem internet e sincroniza entre aparelhos. [Abrir o app](https://mauro-neo.github.io/Saldos/)
+React, TypeScript, IndexedDB, PWA e Supabase
+
+**[Monitor de Web Vitals](https://github.com/Mauro-Neo/monitor-web-vitals)**: mede o desempenho do Saldo em visitas reais e compara as versões. [Ver o painel](https://mauro-neo.github.io/monitor-web-vitals/)
+React, TypeScript e PostgreSQL
+
+Os dois têm testes automatizados, publicação contínua e as decisões de arquitetura registradas.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/mauro-silva-2a5677184/)
